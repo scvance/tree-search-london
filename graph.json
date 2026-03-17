@@ -1,0 +1,3664 @@
+{
+  "nodes": [
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "TOP_LEFT_SMALL",
+      "xy": [0, 9],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "TOP_LEFT_LARGE",
+      "xy": [1, 9],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "TOP_LEFT_LARGE",
+      "xy": [2, 9],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "TOP_LEFT_LARGE",
+      "xy": [0, 7],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "TOP_LEFT_LARGE",
+      "xy": [1, 8],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "TOP_MIDDLE",
+      "xy": [3, 8],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "TOP_MIDDLE",
+      "xy": [3, 7],
+      "start": true,
+      "color": "green"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "TOP_MIDDLE",
+      "xy": [4, 9],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "TOP_MIDDLE",
+      "xy": [5, 9],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": true,
+      "location": "TOP_MIDDLE",
+      "xy": [6, 8],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "TOP_MIDDLE",
+      "xy": [6, 7],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "TOP_RIGHT_LARGE",
+      "xy": [7, 9],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "TOP_RIGHT_LARGE",
+      "xy": [8, 8],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "TOP_RIGHT_LARGE",
+      "xy": [9, 8],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "TOP_RIGHT_LARGE",
+      "xy": [9, 7],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "TOP_RIGHT_SMALL",
+      "xy": [9, 9],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": true,
+      "location": "MIDDLE_LEFT",
+      "xy": [0, 6],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "MIDDLE_LEFT",
+      "xy": [2, 6],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "MIDDLE_LEFT",
+      "xy": [1, 5],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "MIDDLE_LEFT",
+      "xy": [0, 4],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "MIDDLE_LEFT",
+      "xy": [2, 5],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "MIDDLE_LEFT",
+      "xy": [2, 4],
+      "start": true,
+      "color": "purple"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "MIDDLE_MIDDLE",
+      "xy": [4, 6],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "MIDDLE_MIDDLE",
+      "xy": [6, 6],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "MIDDLE_MIDDLE",
+      "xy": [4, 5],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "MIDDLE_MIDDLE",
+      "xy": [5, 5],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "MIDDLE_MIDDLE",
+      "xy": [4, 3],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "MIDDLE_MIDDLE",
+      "xy": [4, 4],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "MIDDLE_MIDDLE",
+      "xy": [3, 3],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "MIDDLE_MIDDLE",
+      "xy": [6, 3],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "RANDOM",
+      "tourist": true,
+      "location": "MIDDLE_MIDDLE",
+      "xy": [5, 6],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "MIDDLE_RIGHT",
+      "xy": [7, 6],
+      "start": true,
+      "color": "red"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "MIDDLE_RIGHT",
+      "xy": [7, 3],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "MIDDLE_RIGHT",
+      "xy": [9, 6],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "MIDDLE_RIGHT",
+      "xy": [8, 5],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "MIDDLE_RIGHT",
+      "xy": [7, 4],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": true,
+      "location": "MIDDLE_RIGHT",
+      "xy": [9, 3],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "BOTTOM_LEFT_SMALL",
+      "xy": [0, 0],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "BOTTOM_LEFT_LARGE",
+      "xy": [0, 2],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "BOTTOM_LEFT_LARGE",
+      "xy": [1, 0],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "BOTTOM_LEFT_LARGE",
+      "xy": [1, 1],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "BOTTOM_LEFT_LARGE",
+      "xy": [2, 2],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "BOTTOM_MIDDLE",
+      "xy": [3, 2],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "BOTTOM_MIDDLE",
+      "xy": [3, 0],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": true,
+      "location": "BOTTOM_MIDDLE",
+      "xy": [4, 0],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "BOTTOM_MIDDLE",
+      "xy": [5, 0],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "BOTTOM_MIDDLE",
+      "xy": [5, 2],
+      "start": true,
+      "color": "blue"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "BOTTOM_MIDDLE",
+      "xy": [6, 1],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "BOTTOM_RIGHT_LARGE",
+      "xy": [7, 0],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "TRIANGLE",
+      "tourist": false,
+      "location": "BOTTOM_RIGHT_LARGE",
+      "xy": [8, 1],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "PENTAGON",
+      "tourist": false,
+      "location": "BOTTOM_RIGHT_LARGE",
+      "xy": [9, 2],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "CIRCLE",
+      "tourist": false,
+      "location": "BOTTOM_RIGHT_LARGE",
+      "xy": [8, 2],
+      "start": false,
+      "color": "null"
+    },
+    {
+      "type": "SQUARE",
+      "tourist": false,
+      "location": "BOTTOM_RIGHT_SMALL",
+      "xy": [9, 0],
+      "start": false,
+      "color": "null"
+    }
+  ],
+  "edges": [
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_SMALL",
+        "xy": [0, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 9],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_SMALL",
+        "xy": [0, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_SMALL",
+        "xy": [0, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [0, 7],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [2, 9],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 7],
+        "start": true,
+        "color": "green"
+      },
+      "blocks_edges": [36, 6, 7],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [2, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [5],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [2, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [41, 36, 5, 39],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [2, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [2, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [4, 9],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [4, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [4, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [46, 33, 35, 14],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [4, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 7],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [32, 33, 14, 15],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [4, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [5, 9],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [5, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 7],
+        "start": true,
+        "color": "green"
+      },
+      "blocks_edges": [33, 11, 12, 35],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [5, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "RANDOM",
+        "tourist": true,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [32, 33, 12, 46],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [5, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": true,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [5, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [7, 9],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [7, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": true,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [7, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_SMALL",
+        "xy": [9, 9],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [7, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 6],
+        "start": true,
+        "color": "red"
+      },
+      "blocks_edges": [50, 28, 29],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [7, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [8, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_SMALL",
+        "xy": [9, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [8, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_SMALL",
+        "xy": [9, 9],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [9, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [9, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [8, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [9, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [9, 7],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [9, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 6],
+        "start": true,
+        "color": "red"
+      },
+      "blocks_edges": [50, 27, 30],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [8, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [8, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [26, 50, 52],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [8, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": true,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [20],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [8, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [49, 50, 20],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [8, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [9, 7],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [26],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": true,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 7],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": true,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [35, 12, 46, 15],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": true,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [11, 12, 14, 15],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 7],
+        "start": true,
+        "color": "green"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "RANDOM",
+        "tourist": true,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [32, 46, 11, 14],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 8],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [5, 7],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [0, 7],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [1, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [41, 42, 71],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [1, 8],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [68, 70, 7, 41, 43, 44],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [0, 7],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": true,
+        "location": "MIDDLE_LEFT",
+        "xy": [0, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [0, 7],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 7],
+        "start": true,
+        "color": "green"
+      },
+      "blocks_edges": [39, 38, 7],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "TOP_LEFT_LARGE",
+        "xy": [0, 7],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [72, 38, 71],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 7],
+        "start": true,
+        "color": "green"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [39],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 7],
+        "start": true,
+        "color": "green"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [3, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [99, 68, 70, 39, 74, 82, 83],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 7],
+        "start": true,
+        "color": "green"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [3, 7],
+        "start": true,
+        "color": "green"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 7],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [32, 35, 11, 15],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 7],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "RANDOM",
+        "tourist": true,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 7],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 7],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 6],
+        "start": true,
+        "color": "red"
+      },
+      "blocks_edges": [29],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "TOP_MIDDLE",
+        "xy": [6, 7],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [9, 7],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [26, 27, 20, 29],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "TOP_RIGHT_LARGE",
+        "xy": [9, 7],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [9, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [9, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 6],
+        "start": true,
+        "color": "red"
+      },
+      "blocks_edges": [27],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [9, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [8, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [9, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": true,
+        "location": "MIDDLE_RIGHT",
+        "xy": [9, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 6],
+        "start": true,
+        "color": "red"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [8, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 6],
+        "start": true,
+        "color": "red"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [89, 59],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 6],
+        "start": true,
+        "color": "red"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [102, 86, 88, 89, 90, 59, 62, 63],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 6],
+        "start": true,
+        "color": "red"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": true,
+        "location": "MIDDLE_RIGHT",
+        "xy": [9, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [89, 56, 57, 91, 92],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "RANDOM",
+        "tourist": true,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [63],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [102, 89, 90, 63, 57],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "RANDOM",
+        "tourist": true,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [89, 57, 61, 62],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "RANDOM",
+        "tourist": true,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "RANDOM",
+        "tourist": true,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [67],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "RANDOM",
+        "tourist": true,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [65],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [44, 39],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 4],
+        "start": true,
+        "color": "purple"
+      },
+      "blocks_edges": [39, 74, 44, 82, 83],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": true,
+        "location": "MIDDLE_LEFT",
+        "xy": [0, 6],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [42, 38],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [1, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [42],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [82, 44, 70],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": true,
+        "location": "MIDDLE_LEFT",
+        "xy": [0, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [1, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": true,
+        "location": "MIDDLE_LEFT",
+        "xy": [0, 6],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [0, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [1, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [0, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [1, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [96, 122, 93, 95],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [1, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [1, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 4],
+        "start": true,
+        "color": "purple"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 4],
+        "start": true,
+        "color": "purple"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [74, 44, 70],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [100, 99, 44, 70],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [88, 57, 102, 87],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [86],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 2],
+        "start": true,
+        "color": "blue"
+      },
+      "blocks_edges": [112, 57, 102, 86],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [8, 5],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [56, 57, 59, 62, 63],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [5, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [57, 102, 62, 103],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [8, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [59],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [8, 5],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [105, 59],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [0, 4],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 4],
+        "start": true,
+        "color": "purple"
+      },
+      "blocks_edges": [78],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [0, 4],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [0, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [0, 4],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [2, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [96, 78],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 4],
+        "start": true,
+        "color": "purple"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [0, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [78, 95],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 4],
+        "start": true,
+        "color": "purple"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [2, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 4],
+        "start": true,
+        "color": "purple"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [3, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_LEFT",
+        "xy": [2, 4],
+        "start": true,
+        "color": "purple"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [83, 44],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 4],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [3, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [83],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 4],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 4],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 4],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [86, 88, 57, 90, 62],
+      "blocked": false,
+      "crosses_river": true
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 4],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [90],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 4],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": true,
+        "location": "MIDDLE_RIGHT",
+        "xy": [9, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [92],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": true,
+        "location": "MIDDLE_RIGHT",
+        "xy": [9, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": true,
+        "location": "MIDDLE_RIGHT",
+        "xy": [9, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [9, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [7, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [142, 115, 134],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": true,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [4, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [131, 133, 134, 135, 145, 114, 115],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_RIGHT",
+        "xy": [7, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [88],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 2],
+        "start": true,
+        "color": "blue"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [6, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [134, 110],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [6, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [134, 109, 110],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 2],
+        "start": true,
+        "color": "blue"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [3, 3],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [4, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": true,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [4, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [145, 130, 131, 132],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [3, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [2, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "MIDDLE_MIDDLE",
+        "xy": [3, 3],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [0, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [2, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [78],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [0, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [0, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_SMALL",
+        "xy": [0, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [2, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [2, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [2, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": true,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [4, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [128, 129, 145, 132],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [145, 127],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [145, 127],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 2],
+        "start": true,
+        "color": "blue"
+      },
+      "blocks_edges": [119],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [145, 132, 110, 119],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 2],
+        "start": true,
+        "color": "blue"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [145, 131, 127, 119],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 2],
+        "start": true,
+        "color": "blue"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [145, 110],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 2],
+        "start": true,
+        "color": "blue"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [114, 115, 109, 110],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 2],
+        "start": true,
+        "color": "blue"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [6, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [110],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [9, 2],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [9, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [9, 2],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_SMALL",
+        "xy": [9, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 1],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_SMALL",
+        "xy": [9, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 1],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [7, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [8, 1],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [6, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [109],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [6, 1],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [7, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [6, 1],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [6, 1],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 1],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [128, 129, 131, 132, 133, 110, 119, 127],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 1],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_SMALL",
+        "xy": [0, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 1],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_SMALL",
+        "xy": [0, 0],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_LEFT_LARGE",
+        "xy": [1, 0],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "PENTAGON",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [3, 0],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": true,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [4, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": true,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [4, 0],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "TRIANGLE",
+        "tourist": false,
+        "location": "BOTTOM_MIDDLE",
+        "xy": [5, 0],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [7, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    },
+    {
+      "node1": {
+        "type": "CIRCLE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_LARGE",
+        "xy": [7, 0],
+        "start": false,
+        "color": "null"
+      },
+      "node2": {
+        "type": "SQUARE",
+        "tourist": false,
+        "location": "BOTTOM_RIGHT_SMALL",
+        "xy": [9, 0],
+        "start": false,
+        "color": "null"
+      },
+      "blocks_edges": [],
+      "blocked": false,
+      "crosses_river": false
+    }
+  ]
+}
